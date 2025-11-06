@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #450693;
+}
+
+.player-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #8C00FF;
+    color: #F5F1DC;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 0 4px 2px #12001f;
+
+}
+
+#audio-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#audio-player {
+    background-color: #FF3F7F;
+}
+
+.control-btns {
+    display: flex;
+    /* gap: 10px; */
+    justify-content: space-between;
+}
+
+.btn {
+    padding: 6px 40px;
+    border-style: none;
+    border-radius: 3px;
+    border: 1px solid transparent;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: #FF8040;
+    color: #F5F1DC;
+}
+
+.btn:active {
+    background-color: #8C00FF;
+    color: #FF8040;
+    border: 1px solid #FF8040;
+}
